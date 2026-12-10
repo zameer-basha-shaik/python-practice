@@ -1,4 +1,4 @@
 # python-practice
-My Python Learning Journery!
+My Python Learning Journey!
 
 To Become an expert in Backend Development and Build Reliable Systems
